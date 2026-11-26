@@ -69,6 +69,40 @@ table.rep td.n{text-align:center;white-space:nowrap}table.rep .st-ok{color:var(-
 .seltopic{display:flex;gap:14px;align-items:center;background:var(--mint);border-radius:14px;padding:14px 16px}.seltopic .ic{font-size:28px;width:50px;height:50px;border-radius:12px;background:#fff;display:grid;place-items:center;flex:none}.seltopic h3{margin:0;font-size:18px;line-height:1.25}.seltopic span.m{font-size:13px;color:var(--teal);font-weight:700}
 .linkrow{display:flex;gap:10px;align-items:center;border-top:1px solid var(--line);padding:10px 0;flex-wrap:wrap}.linkrow b{min-width:160px}.linkrow code{flex:1;min-width:200px;font-size:13px;background:var(--paper);padding:6px 8px;border-radius:8px;word-break:break-all}
 .remember{display:flex;gap:10px;align-items:flex-start;margin-top:14px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;cursor:pointer;font-size:15px;font-weight:600}.remember input{accent-color:var(--teal);width:20px;height:20px;margin:1px 0 0;flex:none}.remember small{display:block;font-weight:400;font-size:12.5px;color:var(--muted);margin-top:2px}
+/* ====== Sijil ====== */
+#certPrint{display:none}
+.cert{width:297mm;height:210mm;position:relative;background:#fff;overflow:hidden;color:#152b2b;font-family:Inter,"Segoe UI",Roboto,Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact;text-align:center}
+.cert .c-clip{position:absolute;inset:9mm;border-radius:3mm;overflow:hidden}
+.cert .c-ring{position:absolute;right:-48mm;top:-48mm;width:120mm;height:120mm;border:16mm solid #e8f5f1;border-radius:50%}
+.cert .c-ring2{position:absolute;left:-40mm;bottom:-56mm;width:110mm;height:110mm;border:10mm solid #f4f8f6;border-radius:50%}
+.cert .c-frame{position:absolute;inset:9mm;border:1.6mm solid #123c3a;border-radius:3mm}
+.cert .c-frame:after{content:"";position:absolute;inset:2.2mm;border:.35mm solid #c9a24a;border-radius:1.6mm}
+.cert .c-band{position:absolute;left:9mm;top:9mm;bottom:9mm;width:16mm;background:#123c3a;border-radius:2mm 0 0 2mm}
+.cert .c-band:after{content:"";position:absolute;right:-1.2mm;top:0;bottom:0;width:1.2mm;background:#c9a24a}
+.cert .c-in{position:absolute;left:38mm;right:24mm;top:20mm;bottom:23mm;display:flex;flex-direction:column;align-items:center}
+.cert .c-org{font-weight:800;letter-spacing:.16em;font-size:13pt;color:#123c3a}
+.cert .c-unit{font-size:9.5pt;letter-spacing:.2em;text-transform:uppercase;color:#087e75;font-weight:700;margin-top:1.5mm}
+.cert .c-title{font-family:Georgia,"Times New Roman",serif;font-size:40pt;letter-spacing:.12em;color:#123c3a;margin-top:9mm;line-height:1}
+.cert .c-sub{font-size:10pt;letter-spacing:.3em;text-transform:uppercase;color:#a07c26;font-weight:700;margin-top:3mm}
+.cert .c-lead{font-size:11.5pt;color:#566868;margin-top:8mm}
+.cert .c-name{font-family:Georgia,"Times New Roman",serif;font-size:30pt;margin-top:3mm;padding:0 12mm 2.5mm;border-bottom:.4mm solid #c9a24a;line-height:1.15;max-width:215mm}
+.cert .c-ids{font-size:10pt;color:#566868;margin-top:2.5mm}
+.cert .c-body{font-size:11.5pt;color:#334545;margin-top:6mm;line-height:1.55;max-width:215mm}
+.cert .c-topic{display:inline-block;font-weight:800;font-size:15pt;color:#087e75;margin:1.5mm 0}
+.cert .c-score{display:inline-flex;gap:3mm;align-items:center;margin-top:4mm;background:#e8f5f1;border-radius:20mm;padding:2mm 6mm;font-size:10.5pt;font-weight:700;color:#205f43}
+.cert .c-score b{font-size:12pt}.cert .c-pill{background:#20734f;color:#fff;border-radius:20mm;padding:.8mm 3.5mm;font-size:9pt;letter-spacing:.1em}
+.cert .c-foot{margin-top:auto;width:100%;display:flex;justify-content:space-between;align-items:flex-end;gap:8mm}
+.cert .c-sig{width:80mm;font-size:9.5pt;color:#334545}.cert .c-sig i{display:block;border-top:.35mm solid #152b2b;margin-bottom:1.8mm}.cert .c-sig b{display:block;font-size:10pt;color:#152b2b}
+.cert .c-seal{width:30mm;height:30mm;border-radius:50%;border:.8mm solid #c9a24a;display:flex;align-items:center;justify-content:center;color:#a07c26;font-size:7pt;font-weight:800;letter-spacing:.12em;line-height:1.35;position:relative;flex:none}
+.cert .c-seal:before{content:"";position:absolute;inset:1.6mm;border:.3mm dashed #c9a24a;border-radius:50%}
+.cert .c-meta{position:absolute;left:38mm;right:24mm;bottom:15mm;display:flex;justify-content:space-between;font-size:7.5pt;color:#8a9a9a;letter-spacing:.04em}
+.certbox{margin:14px auto 0;max-width:460px;border:1.5px solid #e3cf9c;background:#fffaf0;border-radius:12px;padding:12px 14px;font-size:14px;color:#644a0a}
+.certbox .btn{margin-top:8px;width:100%;background:#a07c26;color:#fff}
+.modal{position:fixed;inset:0;background:#0b1f1ecc;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px}
+.modal .mbox{background:#fff;border-radius:16px;width:100%;max-width:980px;max-height:100%;overflow:auto;padding:16px}
+.modal .prev{width:100%;overflow:hidden;border-radius:8px;box-shadow:0 4px 18px #0002;background:#fff}
+.modal .prev .cert{transform-origin:0 0}
+.modal .mhint{font-size:13px;color:var(--muted);margin:10px 0 0}
 .idsum{display:flex;align-items:center;gap:12px;background:var(--mint);border-radius:12px;padding:12px 14px}.idsum .who{flex:1;min-width:0}.idsum .who b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.idsum .who span{font-size:13px;color:var(--muted)}
 .topbar{display:none}#feedback,#qErr{scroll-margin-bottom:110px}
 @media(max-width:640px){
@@ -97,6 +131,9 @@ table.rep td.n{text-align:center;white-space:nowrap}table.rep .st-ok{color:var(-
 @page{size:A4;margin:12mm}
 @media print{
  .savestate{display:none!important}
+ body.printing-cert>*:not(#certPrint){display:none!important}
+ body.printing-cert #certPrint{display:block!important}
+ body.printing-cert .cert{page-break-after:avoid;break-after:avoid}
  body{background:#fff;font-size:12px}.wrap{margin:0;max-width:none;padding:0}
  .hero,.note,.buttons,.no-print,.linkbtn{display:none!important}
  .panel{border:0;box-shadow:none;padding:0;margin:0}
@@ -188,13 +225,14 @@ table.rep td.n{text-align:center;white-space:nowrap}table.rep .st-ok{color:var(-
  </div>
  <div class="print-only ph"><h1>Laporan Keputusan Penilaian Taklimat HSE — Sepangar Chemical Industry Sdn Bhd</h1><div id="phInfo"></div></div>
  <div class="stats" id="stats"></div>
- <div class="tblwrap"><table class="rep"><thead><tr><th>Bil</th><th>Nama</th><th>No. pekerja</th><th>Jabatan</th><th>Topik</th><th>Tarikh</th><th>Skor</th><th>%</th><th>Status</th></tr></thead><tbody id="repBody"></tbody></table></div>
+ <div class="tblwrap"><table class="rep"><thead><tr><th>Bil</th><th>Nama</th><th>No. pekerja</th><th>Jabatan</th><th>Topik</th><th>Tarikh</th><th>Skor</th><th>%</th><th>Status</th><th class="no-print">Sijil</th></tr></thead><tbody id="repBody"></tbody></table></div>
  <p id="repEmpty" class="hidden" style="color:var(--muted);text-align:center;padding:20px">Tiada rekod untuk penapis ini.</p>
  <div class="print-only sign"><div>Disediakan oleh (Pegawai HSE)<br><br>Nama:<br>Tarikh:</div><div>Disemak oleh<br><br>Nama:<br>Tarikh:</div></div>
 </section>
 
 <p class="note">Bahan latihan dalaman SCI. Sentiasa ikut prosedur tempat kerja dan arahan yang berkaitan.<br><button class="linkbtn" id="adminOpen">🔒 Laporan keputusan (admin)</button></p>
 </main>
+<div id="certPrint"></div>
 
 <script>
 /* ====== TETAPAN: tampal URL Web App Apps Script di sini ====== */
@@ -324,22 +362,25 @@ function finish(){
  const review=qs.map((q,i)=>{ans[q.id]=answers[i];const c=checks[i]?checks[i].correct:correctIndex(q),ok=answers[i]===c;if(ok)score++;return{id:q.id,chosen:answers[i],correct:c,isCorrect:ok,e:q.e}});
  const total=qs.length,pct=Math.round(score/total*100);
  const payload=Object.assign({topic:cur.code,answers:ans,clientTs:new Date().toISOString(),sid:Date.now().toString(36)+Math.random().toString(36).slice(2,8)},id);
+ curSid=payload.sid;curRes={id,topik:cur.name,skor:score,jumlah:total,pct,lulus:pct>=cur.pass};
  showResult({score,total,pct,pass:cur.pass,lulus:pct>=cur.pass,review},id);
  const box=lsGet(OUTBOX_KEY)||[];box.push(payload);lsSet(OUTBOX_KEY,box);
  flushOutbox();
 }
-let flushing=false;
+let flushing=false,curSid='',curRes=null;
 async function flushOutbox(){
  if(flushing)return;flushing=true;setSave('saving');
  let box=lsGet(OUTBOX_KEY)||[],failed=false;
  while(box.length){
   const p=box[0];
-  try{await api('submit',p,true)}
+  try{const r=await api('submit',p,true);if(p.sid===curSid&&curRes)onSaved(r)}
   catch(e){if(/Topik tidak dijumpai|Nama dan jabatan|Tiada soalan/.test(e.message)){/* data tidak sah — buang */}else{failed=true;break}}
   box=(lsGet(OUTBOX_KEY)||[]).filter(x=>x.sid!==p.sid);lsSet(OUTBOX_KEY,box);
  }
- flushing=false;setSave(failed?'failed':'saved');
+ flushing=false;setSave(failed?'failed':'saved');if(failed&&curRes&&curRes.lulus&&!curRes.certNo)setCertBox('failed');
 }
+function onSaved(r){if(!curRes)return;Object.assign(curRes,{certNo:r.certNo||'',ts:r.ts||''});if(typeof r.score==='number'){curRes.skor=r.score;curRes.jumlah=r.total;curRes.pct=r.pct;curRes.lulus=r.lulus}
+ if(curRes.lulus&&curRes.certNo)setCertBox('ready',Object.assign({nama:curRes.id.nama,noPekerja:curRes.id.noPekerja,jabatan:curRes.id.jabatan},curRes));else if(curRes.lulus)setCertBox('failed')}
 function setSave(s){const el=$('saveState');if(!el)return;
  el.className='savestate '+s;
  el.innerHTML=s==='saving'?'<span class="spin"></span>Menyimpan keputusan…':s==='saved'?'✓ Keputusan anda telah direkodkan.':'⚠ Belum disimpan — tiada sambungan. <button class="btn secondary sm" onclick="flushOutbox()">Hantar semula</button><br><span style="font-size:12px">Keputusan disimpan dalam telefon ini dan akan dihantar secara automatik apabila anda membuka portal semula.</span>'}
@@ -352,13 +393,53 @@ function showResult(d,id){
  <span class="badge ${d.lulus?'ok':'no'}">${d.lulus?'LULUS':'GAGAL'}</span>
  <p>Skor: ${d.pct}% (markah lulus ${d.pass}%).</p>
  <div id="saveState" class="savestate"></div>
- <div class="buttons" style="justify-content:center"><button class="btn primary" id="done">Kembali ke menu</button><button class="btn secondary" id="retry">Cuba lagi</button><button class="btn secondary" onclick="window.print()">Cetak / simpan PDF</button></div>
+ ${d.lulus?'<div class="certbox" id="certBox">🎓 Sijil penyertaan anda sedang disediakan…</div>':''}
+ <div class="buttons" style="justify-content:center"><button class="btn primary" id="done">Kembali ke menu</button><button class="btn secondary" id="retry">Cuba lagi</button><button class="btn secondary" onclick="window.print()">Cetak keputusan</button></div>
  <h3 style="margin:26px auto 0;font-size:16px;text-align:left;max-width:700px">Semakan jawapan</h3>
  <div class="review">${d.review.map((r,k)=>{const q=qs[k];return `<details><summary>${r.isCorrect?'✓':'↻'} Soalan ${k+1}${q.t?': '+esc(q.t):''} — ${r.isCorrect?'Betul':'Semak semula'}</summary><div class="ans">${esc(q.q)}<br><strong>Jawapan anda:</strong> ${r.chosen===null?'—':esc(L[r.chosen]+'. '+q.o[r.chosen])}<br><strong>Jawapan betul:</strong> ${r.correct<0?'—':esc(L[r.correct]+'. '+q.o[r.correct])}<br>${esc(r.e)}</div></details>`}).join('')}</div>`;
  $('retry').onclick=()=>startQuiz();
  $('done').onclick=()=>{clearLink();show('home');renderTopics()};
 }
 window.addEventListener('beforeunload',ev=>{if(flushing){ev.preventDefault();ev.returnValue=''}});
+
+/* ====== SIJIL (untuk peserta LULUS sahaja) ====== */
+const BULAN=['Januari','Februari','Mac','April','Mei','Jun','Julai','Ogos','September','Oktober','November','Disember'];
+function tarikhPanjang(ts){const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(ts||'');if(!m){const d=new Date();return `${d.getDate()} ${BULAN[d.getMonth()]} ${d.getFullYear()}`}return `${+m[3]} ${BULAN[+m[2]-1]} ${m[1]}`}
+function certHTML(c){
+ const n=c.nama||'',nameSize=n.length>40?'20pt':n.length>28?'24pt':'30pt',yr=(c.ts||'').slice(0,4)||new Date().getFullYear();
+ const ids=[c.noPekerja?`No. Pekerja: ${esc(c.noPekerja)}`:'',c.jabatan?`Jabatan / Seksyen: ${esc(c.jabatan)}`:''].filter(Boolean).join(' &nbsp;·&nbsp; ');
+ return `<div class="cert"><div class="c-clip"><div class="c-ring"></div><div class="c-ring2"></div></div><div class="c-frame"></div><div class="c-band"></div>
+ <div class="c-in"><div class="c-org">SEPANGAR CHEMICAL INDUSTRY SDN BHD</div><div class="c-unit">Unit Keselamatan, Kesihatan &amp; Alam Sekitar (HSE)</div>
+ <div class="c-title">SIJIL PENYERTAAN</div><div class="c-sub">Taklimat Kesedaran Keselamatan</div>
+ <div class="c-lead">Dengan ini disahkan bahawa</div><div class="c-name" style="font-size:${nameSize}">${esc(n)}</div><div class="c-ids">${ids}</div>
+ <div class="c-body">telah menghadiri taklimat kesedaran keselamatan<br><span class="c-topic">${esc(c.topik)}</span><br>dan telah menjawab penilaian selepas taklimat pada <b>${esc(tarikhPanjang(c.ts))}</b>.</div>
+ <div class="c-score">Keputusan penilaian: <b>${c.skor} / ${c.jumlah} (${c.pct}%)</b> <span class="c-pill">LULUS</span></div>
+ <div class="c-foot"><div class="c-sig"><i></i><b>Seksyen Keselamatan dan Kesihatan</b>Sepangar Chemical Industry Sdn Bhd</div><div class="c-seal">UNIT HSE<br>SCI<br>${esc(yr)}</div><div class="c-sig"><i></i><b>Pengarah Operasi</b>Sepangar Chemical Industry Sdn Bhd</div></div></div>
+ <div class="c-meta"><span>No. Sijil: ${esc(c.certNo)}</span><span>Dijana melalui Portal Penilaian Taklimat HSE · Sijil latihan dalaman</span></div></div>`;
+}
+let certPageStyle=null;
+function printCert(c){
+ $('certPrint').innerHTML=certHTML(c);
+ certPageStyle=document.createElement('style');certPageStyle.textContent='@page{size:A4 landscape;margin:0}';document.head.append(certPageStyle);
+ document.body.classList.add('printing-cert');
+ const old=document.title;document.title='Sijil '+(c.certNo||'');
+ const done=()=>{document.body.classList.remove('printing-cert');if(certPageStyle){certPageStyle.remove();certPageStyle=null}document.title=old;window.removeEventListener('afterprint',done)};
+ window.addEventListener('afterprint',done);setTimeout(()=>{window.print();setTimeout(()=>{if(!matchMedia('print').matches)done()},1500)},50);
+}
+function openCert(c){
+ const m=document.createElement('div');m.className='modal';
+ m.innerHTML=`<div class="mbox"><div class="prev" id="certPrev">${certHTML(c)}</div><p class="mhint">Tekan <b>Simpan / Cetak</b>, kemudian pilih <b>Save as PDF</b> (Simpan sebagai PDF) untuk menyimpan sijil di telefon atau komputer.</p><div class="buttons"><button class="btn secondary" id="certClose">Tutup</button><button class="btn primary" id="certSave">🖨 Simpan / Cetak</button></div></div>`;
+ document.body.append(m);
+ const fit=()=>{const box=m.querySelector('#certPrev'),el=box.querySelector('.cert');const s=box.clientWidth/el.offsetWidth;el.style.transform=`scale(${s})`;box.style.height=(el.offsetHeight*s)+'px'};fit();
+ window.addEventListener('resize',fit);
+ const close=()=>{window.removeEventListener('resize',fit);m.remove()};
+ m.querySelector('#certClose').onclick=close;m.onclick=e=>{if(e.target===m)close()};
+ m.querySelector('#certSave').onclick=()=>printCert(c);
+}
+function setCertBox(state,c){const el=$('certBox');if(!el)return;
+ if(state==='ready'){el.innerHTML=`🎓 <b>Tahniah!</b> Sijil penyertaan anda telah sedia.<br><span style="font-size:12px">No. sijil: ${esc(c.certNo)}</span><button class="btn" id="certOpen">Lihat &amp; simpan sijil</button>`;$('certOpen').onclick=()=>openCert(c)}
+ else if(state==='pending'){el.innerHTML='🎓 Sijil penyertaan anda sedang disediakan…'}
+ else{el.innerHTML='🎓 Sijil akan tersedia selepas keputusan anda berjaya disimpan. Jika tidak sempat, sila minta salinan daripada Seksyen Keselamatan dan Kesihatan.'}}
 
 /* ====== ADMIN / LAPORAN ====== */
 let adminPw='',allRows=[],repTopics=[];
@@ -393,7 +474,8 @@ function filtered(){
 function renderReport(){
  const rows=filtered(),n=rows.length,lulus=rows.filter(r=>r.status==='LULUS').length,avg=n?Math.round(rows.reduce((s,r)=>s+r.pct,0)/n):0;
  $('stats').innerHTML=`<div class="stat"><b>${n}</b><span>Rekod</span></div><div class="stat"><b>${lulus}</b><span>Lulus</span></div><div class="stat"><b>${n-lulus}</b><span>Gagal</span></div><div class="stat"><b>${avg}%</b><span>Purata skor</span></div>`;
- $('repBody').innerHTML=rows.map((r,i)=>`<tr><td class="n">${i+1}</td><td>${esc(r.nama)}</td><td>${esc(r.noPekerja)}</td><td>${esc(r.jabatan)}</td><td>${esc(r.topik)}</td><td style="white-space:nowrap">${esc(fmtDate(r.ts))}</td><td class="n">${r.skor}/${r.jumlah}</td><td class="n">${r.pct}%</td><td class="${r.status==='LULUS'?'st-ok':'st-no'}">${esc(r.status)}</td></tr>`).join('');
+ $('repBody').innerHTML=rows.map((r,i)=>`<tr><td class="n">${i+1}</td><td>${esc(r.nama)}</td><td>${esc(r.noPekerja)}</td><td>${esc(r.jabatan)}</td><td>${esc(r.topik)}</td><td style="white-space:nowrap">${esc(fmtDate(r.ts))}</td><td class="n">${r.skor}/${r.jumlah}</td><td class="n">${r.pct}%</td><td class="${r.status==='LULUS'?'st-ok':'st-no'}">${esc(r.status)}</td><td class="no-print">${r.certNo?`<button class="btn secondary sm" data-cert="${esc(r.certNo)}" title="${esc(r.certNo)}">🎓</button>`:''}</td></tr>`).join('');
+ $('repBody').querySelectorAll('[data-cert]').forEach(b=>b.onclick=()=>{const r=allRows.find(x=>x.certNo===b.dataset.cert);if(r)openCert(r)});
  $('repEmpty').classList.toggle('hidden',n>0);
  const tSel=$('fTopic'),tName=tSel.value?tSel.options[tSel.selectedIndex].text:'Semua topik';
  const per=$('fFrom').value||$('fTo').value?`${fmtD($('fFrom').value)||'…'} hingga ${fmtD($('fTo').value)||'…'}`:'Semua tarikh';
